@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training outputs: keep only the final adapter weights and config
+outputs/*/*
+!outputs/lora/adapter_config.json
+!outputs/lora/adapter_model.safetensors
+!outputs/qlora/adapter_config.json
+!outputs/qlora/adapter_model.safetensors
+
+# Caches / trackers
+.cache/
+wandb/
+runs/
+
+results_baseline_v2.txt
+results_baseline4_v2.txt
+
+logs
