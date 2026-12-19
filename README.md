@@ -15,8 +15,7 @@ Fine-tuning **Qwen2.5-0.5B-Instruct** for **function (tool) calling** with **LoR
 - [Repository structure](#repository-structure)
 - [Getting started](#getting-started)
 - [Hardware and runtime](#hardware-and-runtime)
-- [Known limitations](#known-limitations)
-- [References](#references)
+
 
 ---
 
